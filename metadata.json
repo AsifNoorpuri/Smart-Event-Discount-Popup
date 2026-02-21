@@ -1,0 +1,5 @@
+{
+  "name": "Smart Event Discount Popup Builder",
+  "description": "A powerful React application to configure, preview, and generate code for a WordPress Discount Popup plugin. Features live preview, AI-powered copywriting, and instant code export.",
+  "requestFramePermissions": []
+}
